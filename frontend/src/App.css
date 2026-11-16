@@ -104,7 +104,7 @@ h1 {
 
 .content-grid {
   display: grid;
-  grid-template-columns: minmax(0, 1fr) 310px;
+  grid-template-columns: 1fr;
   gap: 18px;
   align-items: stretch;
 }
@@ -169,7 +169,7 @@ h2 {
   min-height: 450px;
 }
 
-.detail-card > .eyebrow {
+.detail-card>.eyebrow {
   margin-bottom: 18px;
 }
 
@@ -299,5 +299,39 @@ footer {
   .chart-card,
   .detail-card {
     padding: 17px;
+  }
+}
+
+.chart-stack {
+  display: flex;
+  flex-direction: column;
+  gap: 18px;
+  min-width: 0;
+}
+
+/* Chart with its selected planet details */
+.chart-detail-row {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) 310px;
+  gap: 18px;
+  align-items: stretch;
+  min-width: 0;
+}
+
+.chart-detail-row .chart-card {
+  min-width: 0;
+}
+
+.chart-detail-row .detail-card {
+  min-height: 100%;
+}
+
+@media (max-width: 1050px) {
+  .chart-detail-row {
+    grid-template-columns: 1fr;
+  }
+
+  .chart-detail-row .detail-card {
+    min-height: auto;
   }
 }
