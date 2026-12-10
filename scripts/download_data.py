@@ -15,12 +15,14 @@ URL = "https://exoplanetarchive.ipac.caltech.edu/TAP/sync"
 columns = [
     "pl_name", "hostname",
     "pl_rade", "pl_radeerr1", "pl_radeerr2",
+    "pl_rade_reflink",
     "pl_bmasse", "pl_bmasseerr1", "pl_bmasseerr2",
-    "pl_bmassprov", "pl_dens",
+    "pl_bmasse_reflink", "pl_bmassprov", "pl_dens",
     "pl_orbper", "pl_orbpererr1", "pl_orbpererr2",
     "pl_orbsmax", "pl_orbeccen", "pl_orbincl", "pl_eqt",
     "discoverymethod", "disc_year", "disc_facility",
     "sy_pnum", "sy_snum", "sy_dist",
+    "st_teff", "st_rad", "st_mass", "st_lum",
     "ra", "dec",
     "pl_controv_flag",
 ]
