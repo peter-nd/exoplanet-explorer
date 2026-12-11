@@ -21,4 +21,4 @@ The app loads its local dataset from `frontend/public/data/exoplanets.json`.
 
 ## Data
 
-The catalogue uses NASA Exoplanet Archive Planetary Systems Composite Parameters. The figures illustrate observed exoplanet data, which is affected by detection and survey biases rather than representing the complete population of planets in the galaxy.
+The catalogue uses NASA Exoplanet Archive Planetary Systems Composite Parameters. The figures illustrate observed exoplanet data, which is affected by detection and survey biases.
