@@ -93,27 +93,27 @@ const axisDefaults = {
 const plotConfig = { responsive: true, displaylogo: false };
 
 const discoveryMethodColors: Record<string, string> = {
-  "Transit": "#2878B5",
-  "Radial Velocity": "#E07A3F",
-  "Microlensing": "#2A9D8F",
-  "Imaging": "#8E6CBE",
-  "Transit Timing Variations": "#D65A8A",
-  "Eclipse Timing Variations": "#C49A32",
-  "Orbital Brightness Modulation": "#64748B",
-  "Astrometry": "#27A3A0",
-  "Pulsar Timing": "#5661A8",
-  "Pulsation Timing Variations": "#A65FA5",
-  "Disk Kinematics": "#95654D",
+  "Transit": "#0072B2",
+  "Radial Velocity": "#D55E00",
+  "Microlensing": "#009E73",
+  "Imaging": "#CC79A7",
+  "Transit Timing Variations": "#E69F00",
+  "Eclipse Timing Variations": "#56B4E9",
+  "Orbital Brightness Modulation": "#332288",
+  "Astrometry": "#882255",
+  "Pulsar Timing": "#44AA99",
+  "Pulsation Timing Variations": "#999933",
+  "Disk Kinematics": "#661100",
   "Solar System": "#166534"
 };
 
 const fallbackColors = [
-  "#2878B5",
-  "#E07A3F",
-  "#2A9D8F",
-  "#8E6CBE",
-  "#D65A8A",
-  "#C49A32"
+  "#0072B2",
+  "#D55E00",
+  "#009E73",
+  "#CC79A7",
+  "#E69F00",
+  "#56B4E9"
 ];
 
 function getDiscoveryMethodColor(method: string, index: number) {
