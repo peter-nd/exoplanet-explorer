@@ -12,11 +12,12 @@ Exoplanet Explorer is an interactive React and TypeScript dashboard for explorin
 ## Run locally
 
 ```bash
+cd frontend
 npm install
 npm run dev
 ```
 
-The app loads its local dataset from `public/data/exoplanets.json`.
+The app loads its local dataset from `frontend/public/data/exoplanets.json`.
 
 ## Data
 
